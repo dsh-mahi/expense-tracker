@@ -1,0 +1,70 @@
+/* Savings Page */
+
+.savings-dashboard {
+  background: linear-gradient(145deg, #1c1c1e 0%, #2c2c2e 100%);
+  padding: 24px;
+  border-radius: 28px;
+  color: white;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.dashboard-stat:last-child {
+  margin-bottom: 0;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.stat-value.positive {
+  color: #2dd36f;
+}
+
+.stat-value.negative {
+  color: #eb445a;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 16px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2dd36f 0%, #26d366 100%);
+  transition: width 0.3s ease;
+  border-radius: 4px;
+}
+
+.recent-change {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Dark Mode */
+body.dark .savings-dashboard {
+  background: linear-gradient(145deg, #ffffff 0%, #565656 100%);
+  box-shadow: 0 8px 24px rgba(137, 137, 137, 0.4);
+}

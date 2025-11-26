@@ -1,0 +1,144 @@
+/* Debts List */
+
+.debts-list {
+  background: transparent;
+  padding: 0;
+}
+
+.debt-item {
+  --background: white;
+  --border-radius: 16px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.icon-box.debt {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  background: rgba(235, 68, 90, 0.1);
+  color: #eb445a;
+}
+
+.icon-box.due {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  background: rgba(45, 211, 111, 0.1);
+  color: #2dd36f;
+}
+
+.debt-details {
+  flex: 1;
+}
+
+.debt-details h2 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #1c1c1e;
+  margin: 0 0 4px 0;
+}
+
+.debt-details .counterparty {
+  font-size: 13px;
+  color: #8e8e93;
+  margin: 0 0 4px 0;
+}
+
+.debt-details .due-date {
+  font-size: 12px;
+  color: #989aa2;
+  margin: 0;
+}
+
+.overdue-badge {
+  color: #ff9500;
+  font-weight: 600;
+}
+
+.debt-amount-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.debt-amount {
+  font-weight: 600;
+  font-size: 16px;
+  color: #eb445a;
+}
+
+.due-amount {
+  font-weight: 600;
+  font-size: 16px;
+  color: #2dd36f;
+}
+
+.status-badge {
+  font-size: 9px;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+/* Dark Mode */
+body.dark .debt-item {
+  --background: #1c1c1e;
+  box-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+body.dark .debt-details h2 {
+  color: #ffffff;
+}
+
+body.dark .debt-details .counterparty,
+body.dark .debt-details .due-date {
+  color: #989aa2;
+}
+
+/* Swipe Actions */
+.debts-list ion-item-options {
+  border: none;
+}
+
+.debts-list ion-item-option {
+  --background: transparent;
+  --color: #8e8e93;
+  padding: 0 16px;
+}
+
+.debts-list ion-item-option ion-icon {
+  font-size: 22px;
+  margin: 0;
+}
+
+.debts-list ion-item-option[color="primary"] {
+  --color: #764ba2;
+}
+
+.debts-list ion-item-option[color="danger"] {
+  --color: #eb445a;
+}
+
+.debts-list ion-item-option:active {
+  opacity: 0.7;
+}
+
+body.dark .debts-list ion-item-option[color="primary"] {
+  --color: #9d7cc4;
+}
+
+body.dark .debts-list ion-item-option[color="danger"] {
+  --color: #ff6b7a;
+}

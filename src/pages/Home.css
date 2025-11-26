@@ -1,0 +1,461 @@
+/* Home.css */
+
+ion-content {
+  --background: #f4f5f8;
+}
+
+ion-toolbar {
+  --background: #f4f5f8;
+  --color: #1c1c1e;
+}
+
+.header-buttons {
+  gap: 0;
+}
+
+/* Dashboard Layout */
+.dashboard-container {
+  margin: 0 0 24px 0;
+}
+
+.dashboard-header {
+  background: linear-gradient(145deg, #1c1c1e 0%, #2c2c2e 100%);
+  padding: 24px;
+  border-radius: 28px;
+  color: white;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.balance-section {
+  margin-bottom: 20px;
+}
+
+.dashboard-header ion-card-subtitle {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.balance-amount {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.time-filter-wrapper {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50px;
+  padding: 4px;
+  backdrop-filter: blur(10px);
+}
+
+.time-filter-toggle {
+  display: flex;
+  align-items: center;
+}
+
+.filter-option {
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.filter-option.active {
+  background: white;
+  color: #1c1c1e;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.stats-container {
+  padding: 0 4px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  margin: 2px;
+  height: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:active {
+  transform: scale(0.98);
+}
+
+.stat-card ion-card-content {
+  padding: 16px;
+  width: 100%;
+}
+
+
+.stat-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+}
+
+.stat-icon-wrapper.income {
+  background: rgba(45, 211, 111, 0.1);
+  color: #2dd36f;
+}
+
+.stat-icon-wrapper.expense {
+  background: rgba(235, 68, 90, 0.1);
+  color: #eb445a;
+}
+
+.stat-card h3 {
+  font-size: 12px;
+  margin: 0;
+  color: #8e8e93;
+  font-weight: 500;
+}
+
+.stat-card p {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 4px 0 0;
+}
+
+.section-title {
+  padding: 10px 4px;
+  margin-top: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1c1c1e;
+  margin: 0;
+}
+
+.section-title-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.calendar-button {
+  --padding-start: 4px;
+  --padding-end: 4px;
+  height: 28px;
+  font-size: 16px;
+  margin: 0;
+}
+
+.filter-segment {
+  margin-bottom: 16px;
+  background: transparent;
+}
+
+.filter-segment ion-segment-button {
+  --color: #8e8e93;
+  --indicator-color: transparent; /* Hide default indicator if we use background */
+  border-radius: 50px;
+  margin: 0 2px;
+  min-height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* All Button - Blue */
+.filter-segment ion-segment-button[value="all"] {
+  --color-checked: #3880ff;
+  --background-checked: rgba(56, 128, 255, 0.15);
+}
+
+/* Income Button - Green */
+.filter-segment ion-segment-button[value="income"] {
+  --color-checked: #2dd36f;
+  --background-checked: rgba(45, 211, 111, 0.15);
+}
+
+/* Expense Button - Red */
+.filter-segment ion-segment-button[value="expense"] {
+  --color-checked: #eb445a;
+  --background-checked: rgba(235, 68, 90, 0.15);
+}
+
+
+.transaction-list {
+  background: transparent;
+  padding: 0;
+}
+
+.transaction-item {
+  --background: white;
+  --border-radius: 16px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+}
+
+.icon-box.income {
+  background: rgba(45, 211, 111, 0.1);
+  color: #2dd36f;
+}
+
+.icon-box.expense {
+  background: rgba(235, 68, 90, 0.1);
+  color: #eb445a;
+}
+
+.transaction-item h2 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #1c1c1e;
+}
+
+.transaction-item p {
+  font-size: 13px;
+  color: #8e8e93;
+}
+
+.transaction-item .notes {
+  font-style: italic;
+  font-size: 12px;
+  color: #aeaeb2;
+}
+
+ion-note {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #8e8e93;
+}
+
+ion-fab-button {
+  --background: #764ba2;
+  --background-activated: #667eea;
+}
+
+/* Section Toggle Styles */
+.section-toggle {
+  margin: 0 0 20px 0;
+  background: white;
+  border-radius: 50px;
+  padding: -5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-toggle ion-segment-button {
+  --indicator-color: transparent;
+  --color: #8e8e93;
+  --color-checked: #ffffff;
+  --background-checked: rgba(53, 54, 55, 0.971);
+  min-height: 24px;
+  font-weight: 600;
+  font-size: 11px;
+  border-radius: 50px;
+  margin: 1px;
+}
+
+
+/* Dark Mode Overrides */
+body.dark ion-content {
+  --background: #000000;
+}
+
+body.dark ion-toolbar {
+  --background: #000000;
+  --color: #ffffff;
+}
+
+body.dark .dashboard-header {
+  background: linear-gradient(145deg, #ffffff 0%, #565656 100%);
+  box-shadow: 0 8px 24px rgba(137, 137, 137, 0.4);
+}
+
+body.dark .stat-card {
+  background: #121111;
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark .stat-card h3 {
+  color: #989aa2;
+}
+
+body.dark .stat-card p {
+  color: #ffffff;
+}
+
+body.dark .section-title h2 {
+  color: #ffffff;
+}
+
+body.dark .transaction-item {
+  --background: #1c1c1e;
+  box-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+body.dark .transaction-item h2 {
+  color: #ffffff;
+}
+
+body.dark .transaction-item p {
+  color: #989aa2;
+}
+
+body.dark .section-toggle {
+  background: #1c1c1e;
+}
+
+body.dark .section-toggle ion-segment-button {
+  --color: #989aa2;
+  --color-checked: #ffffff;
+  --background-checked: #2c2c2e;
+}
+
+body.dark .filter-segment ion-segment-button {
+  --color: #989aa2;
+}
+
+body.dark .empty-state {
+  color: #989aa2;
+}
+
+/* Category Filter Chips */
+.category-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 4px 14px 4px;
+  margin-top: 6px;
+  justify-content: center;
+}
+
+.category-chip {
+  background: white;
+  color: #8e8e93;
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1.5px solid transparent;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  user-select: none;
+}
+
+.category-chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.category-chip:active {
+  transform: scale(0.95);
+}
+
+.category-chip.active {
+  background: rgba(53, 54, 55, 0.971);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Category type colors for "All" segment */
+.category-chip.income {
+  border-color: rgba(45, 211, 111, 0.3);
+  color: #2dd36f;
+}
+
+.category-chip.income.active {
+  background: #2dd36f;
+  color: white;
+  border-color: #2dd36f;
+}
+
+.category-chip.expense {
+  border-color: rgba(235, 68, 90, 0.3);
+  color: #eb445a;
+}
+
+.category-chip.expense.active {
+  background: #eb445a;
+  color: white;
+  border-color: #eb445a;
+}
+
+/* Dark Mode */
+body.dark .category-chip {
+  background: #1c1c1e;
+  color: #989aa2;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark .category-chip:hover {
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.08);
+}
+
+body.dark .category-chip.active {
+  background: #2c2c2e;
+  color: #ffffff;
+  border-color: #2c2c2e;
+}
+
+body.dark .category-chip.income {
+  border-color: rgba(45, 211, 111, 0.3);
+  color: #2dd36f;
+}
+
+body.dark .category-chip.income.active {
+  background: rgba(45, 211, 111, 0.2);
+  color: #2dd36f;
+  border-color: #2dd36f;
+}
+
+body.dark .category-chip.expense {
+  border-color: rgba(235, 68, 90, 0.3);
+  color: #eb445a;
+}
+
+body.dark .category-chip.expense.active {
+  background: rgba(235, 68, 90, 0.2);
+  color: #eb445a;
+  border-color: #eb445a;
+}

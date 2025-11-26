@@ -1,0 +1,79 @@
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 20px 20px 0 0;
+  z-index: 1000;
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+.nav-button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  color: #8e8e93;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  min-width: 48px;
+}
+
+.nav-button ion-icon {
+  font-size: 24px;
+}
+
+.nav-button span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.nav-button:active {
+  transform: scale(0.95);
+}
+
+.nav-button.active {
+  color: #764ba2;
+}
+
+.nav-button.active ion-icon {
+  transform: translateY(-2px);
+}
+
+/* Dark Mode */
+body.dark .bottom-nav {
+  background: #1c1c1e;
+  box-shadow: 0 -2px 10px rgba(255, 255, 255, 0.08);
+}
+
+body.dark .nav-button {
+  color: #989aa2;
+}
+
+body.dark .nav-button.active {
+  color: #9d7cc4;
+}
+
+/* Add padding to pages to prevent overlap */
+ion-content {
+  --padding-bottom: 80px;
+}
+
+/* FAB positioning to avoid bottom nav */
+ion-fab {
+  margin-bottom: 70px;
+}

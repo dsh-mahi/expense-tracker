@@ -1,0 +1,39 @@
+/* Transaction Item Swipe Actions */
+ion-item-sliding ion-item-options {
+  border: none;
+}
+
+ion-item-sliding ion-item-option {
+  --background: transparent;
+  --color: #8e8e93;
+  padding: 0 16px;
+}
+
+ion-item-sliding ion-item-option ion-icon {
+  font-size: 22px;
+  margin: 0;
+}
+
+/* Edit icon color */
+ion-item-sliding ion-item-option[color="primary"] {
+  --color: #764ba2;
+}
+
+/* Delete icon color */
+ion-item-sliding ion-item-option[color="danger"] {
+  --color: #eb445a;
+}
+
+/* Hover/Active states */
+ion-item-sliding ion-item-option:active {
+  opacity: 0.7;
+}
+
+/* Dark mode */
+body.dark ion-item-sliding ion-item-option[color="primary"] {
+  --color: #9d7cc4;
+}
+
+body.dark ion-item-sliding ion-item-option[color="danger"] {
+  --color: #ff6b7a;
+}

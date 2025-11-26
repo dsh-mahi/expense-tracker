@@ -1,0 +1,122 @@
+/* Modern Card-Style Action Sheet */
+ion-action-sheet {
+  --background: transparent;
+  --backdrop-opacity: 0.5;
+}
+
+ion-action-sheet .action-sheet-wrapper {
+  padding: 12px;
+}
+
+ion-action-sheet .action-sheet-container {
+  padding: 0;
+}
+
+ion-action-sheet .action-sheet-group {
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--ion-background-color);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  margin-bottom: 12px;
+}
+
+ion-action-sheet .action-sheet-group:last-child {
+  margin-bottom: 0;
+}
+
+ion-action-sheet .action-sheet-button {
+  height: 56px;
+  font-size: 17px;
+  font-weight: 500;
+  background: var(--ion-background-color);
+  border: none;
+  position: relative;
+  padding: 0 20px;
+  text-align: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+ion-action-sheet .action-sheet-button:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+}
+
+ion-action-sheet .action-sheet-button:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 20%;
+  right: 20%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 10;
+}
+
+ion-action-sheet .action-sheet-button-inner {
+  justify-content: center !important;
+  padding: 0 !important;
+  width: 100%;
+  text-align: center !important;
+}
+
+/* Hide icons */
+ion-action-sheet .action-sheet-icon {
+  display: none !important;
+}
+
+ion-action-sheet .action-sheet-button.action-sheet-destructive {
+  color: var(--ion-color-danger);
+}
+
+ion-action-sheet .action-sheet-button.action-sheet-cancel {
+  font-weight: 600;
+  color: var(--ion-color-primary);
+  background: var(--ion-background-color);
+}
+
+/* Hover/Active states */
+@media (hover: hover) {
+  ion-action-sheet .action-sheet-button:hover {
+    background: var(--ion-color-light);
+  }
+}
+
+ion-action-sheet .action-sheet-button:active {
+  background: var(--ion-color-light-shade);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  ion-action-sheet .action-sheet-group {
+    background: #1c1c1e;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  ion-action-sheet .action-sheet-button {
+    background: #1c1c1e;
+  }
+
+  ion-action-sheet .action-sheet-button:not(:last-child) {
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+  }
+
+  ion-action-sheet .action-sheet-button:not(:last-child)::after {
+    background: rgba(255, 255, 255, 0.25);
+  }
+
+  @media (hover: hover) {
+    ion-action-sheet .action-sheet-button:hover {
+      background: #2c2c2e;
+    }
+  }
+
+  ion-action-sheet .action-sheet-button:active {
+    background: #3a3a3c;
+  }
+
+  ion-action-sheet .action-sheet-button.action-sheet-cancel {
+    background: #1c1c1e;
+  }
+}

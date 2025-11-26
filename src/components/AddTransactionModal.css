@@ -1,0 +1,155 @@
+/* AddTransactionModal.css */
+
+.add-transaction-modal {
+  --border-radius: 20px;
+}
+
+.add-transaction-modal ion-toolbar {
+  --background: transparent;
+  --color: var(--ion-text-color);
+}
+
+.modal-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Type Segment - Matching Home.css .section-toggle */
+.type-segment {
+  margin: 0 0 20px 0;
+  background: white;
+  border-radius: 50px;
+  padding: 2px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.type-segment ion-segment-button {
+  --indicator-color: transparent;
+  --color: #8e8e93;
+  --color-checked: #ffffff;
+  --background-checked: rgba(53, 54, 55, 0.971);
+  min-height: 32px;
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 50px;
+  margin: 1px;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+/* Dark Mode Segment Overrides */
+body.dark .type-segment {
+  background: #1c1c1e;
+}
+
+body.dark .type-segment ion-segment-button {
+  --color: #989aa2;
+  --color-checked: #ffffff;
+  --background-checked: #2c2c2e;
+}
+
+/* Input Groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ion-color-medium);
+  margin-left: 4px;
+}
+
+.custom-input {
+  --background: var(--ion-color-light);
+  --border-radius: 16px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  --min-height: 56px;
+  box-shadow: none;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.custom-input:focus-within {
+  border-color: var(--ion-color-primary);
+  --background: rgba(var(--ion-color-primary-rgb), 0.05);
+}
+
+/* Dark Mode Input Overrides */
+body.dark .custom-input {
+  --background: rgba(255, 255, 255, 0.05);
+}
+
+body.dark .custom-input:focus-within {
+  --background: rgba(var(--ion-color-primary-rgb), 0.1);
+}
+
+.amount-input {
+  font-size: 24px;
+  font-weight: 700;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.primary-button {
+  --border-radius: 16px;
+  --background: linear-gradient(135deg, var(--ion-color-primary) 0%, var(--ion-color-tertiary) 100%);
+  --box-shadow: 0 4px 12px rgba(var(--ion-color-primary-rgb), 0.3);
+  font-weight: 600;
+  height: 50px;
+}
+
+.secondary-button {
+  --border-radius: 16px;
+  --border-color: var(--ion-color-medium);
+  --color: var(--ion-color-medium);
+  font-weight: 600;
+  height: 50px;
+}
+
+body.dark .secondary-button {
+  --border-color: var(--ion-color-step-300);
+  --color: var(--ion-color-light);
+}
+
+/* Category Chips */
+.category-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 4px;
+}
+
+.category-chip {
+  background: var(--ion-color-light);
+  color: var(--ion-color-medium);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.category-chip:active {
+  transform: scale(0.95);
+  background: var(--ion-color-step-100);
+}
+
+body.dark .category-chip {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ion-color-medium);
+}

@@ -1,0 +1,74 @@
+/* AddSavingsModal.css - Reusing styles from AddTransactionModal */
+
+.add-savings-modal {
+  --border-radius: 20px;
+}
+
+.add-savings-modal ion-toolbar {
+  --background: transparent;
+  --color: var(--ion-text-color);
+}
+
+.add-savings-modal .modal-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-savings-modal .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-savings-modal .input-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ion-color-medium);
+  margin-left: 4px;
+}
+
+.add-savings-modal .custom-input {
+  --background: var(--ion-color-light);
+  --border-radius: 16px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  --min-height: 56px;
+  box-shadow: none;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.add-savings-modal .custom-input:focus-within {
+  border-color: var(--ion-color-primary);
+  --background: rgba(var(--ion-color-primary-rgb), 0.05);
+}
+
+.add-savings-modal .amount-input {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.add-savings-modal .action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.add-savings-modal .primary-button {
+  --border-radius: 16px;
+  --background: linear-gradient(135deg, var(--ion-color-primary) 0%, var(--ion-color-tertiary) 100%);
+  --box-shadow: 0 4px 12px rgba(var(--ion-color-primary-rgb), 0.3);
+  font-weight: 600;
+  height: 50px;
+}
+
+/* Dark Mode */
+body.dark .add-savings-modal .custom-input {
+  --background: rgba(255, 255, 255, 0.05);
+}
+
+body.dark .add-savings-modal .custom-input:focus-within {
+  --background: rgba(var(--ion-color-primary-rgb), 0.1);
+}

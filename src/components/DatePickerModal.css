@@ -1,0 +1,64 @@
+.date-picker-modal {
+  --border-radius: 20px 20px 0 0;
+  --background: var(--ion-background-color);
+}
+
+.date-picker-content {
+  --background: transparent;
+}
+
+.date-picker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+.date-picker-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ion-text-color);
+}
+
+.close-button {
+  --color: var(--ion-color-medium);
+  margin: 0;
+}
+
+.calendar-wrapper {
+  background: var(--ion-card-background, #ffffff);
+  border-radius: 24px;
+  padding: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.custom-datetime {
+  border-radius: 16px;
+  --background: transparent;
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .calendar-wrapper {
+    background: var(--ion-card-background, #1e1e1e);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.apply-button {
+  --border-radius: 16px;
+  --box-shadow: 0 4px 12px rgba(var(--ion-color-primary-rgb), 0.3);
+  font-weight: 600;
+  margin: 0;
+  height: 52px;
+}

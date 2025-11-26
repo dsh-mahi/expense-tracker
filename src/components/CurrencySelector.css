@@ -1,0 +1,37 @@
+.currency-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 0;
+}
+
+.currency-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.currency-symbol {
+  font-size: 24px;
+  font-weight: 600;
+  color: #667eea;
+  min-width: 40px;
+  text-align: center;
+}
+
+.currency-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.currency-code {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1c1c1e;
+}
+
+.currency-name {
+  font-size: 13px;
+  color: #8e8e93;
+}

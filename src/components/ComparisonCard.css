@@ -1,0 +1,45 @@
+.comparison-card {
+  margin: 0 0 16px 0;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: #1c1c1e;
+  max-width: 100%;
+}
+
+.comparison-card ion-card-content {
+  padding: 16px !important;
+}
+
+.border-right {
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.comparison-item {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.comparison-label {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.comparison-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.comparison-item ion-text[color="success"],
+.comparison-item ion-text[color="danger"] {
+  color: inherit !important;
+}

@@ -1,0 +1,87 @@
+.calendar-search-modal {
+  --border-radius: 20px 20px 0 0;
+  --background: transparent;
+  --backdrop-opacity: 0.6;
+}
+
+.calendar-modal-content {
+  --background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 2px;
+  padding-bottom: 8px;
+  margin-bottom: 50px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: -10px;
+  padding: 0 10px;
+}
+
+.calendar-header h2 {
+  margin-top: -20px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ion-text-color);
+}
+
+.close-button {
+  --color: var(--ion-color-medium);
+  margin: 0;
+}
+
+.calendar-wrapper {
+  background: var(--ion-card-background, #ffffff);
+  border-radius: 24px;
+  padding: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  margin-bottom: 4px;
+  overflow: hidden;
+}
+
+.custom-datetime {
+  border-radius: 16px;
+  --background: transparent;
+}
+
+/* Dark mode adjustments for the wrapper if needed */
+@media (prefers-color-scheme: dark) {
+  .calendar-wrapper {
+    background: var(--ion-card-background, #1e1e1e);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 4px 8px;
+}
+
+.modal-actions ion-button {
+  --background: #181818;
+  --background-activated: #222222;
+  --border-radius: 16px;
+  --box-shadow: none;
+  margin: 0;
+  height: 48px;
+  text-transform: none;
+  font-weight: 500;
+}
+
+.modal-actions .apply-button {
+  --background: #007aff !important;
+  --background-activated: #0051d5 !important;
+  --border-radius: 16px !important;
+  --color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+.clear-button {
+  --color: var(--ion-color-danger);
+}
